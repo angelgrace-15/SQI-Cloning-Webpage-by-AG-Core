@@ -1,314 +1,218 @@
-*{
+* {
     margin: 0;
-padding: 0;
+    padding: 0;
     box-sizing: border-box;
     font-family: "Poppins", sans-serif;
     color: #666666;
     background-color: #f4f4f4;
-
 }
-.content{
+
+body {
+    padding: 15px;
+}
+
+/* ---------- Main container ---------- */
+.content {
     width: 100%;
-    place-items: inherit;
     max-width: 900px;
-    margin: 60px 100px 60px 250px;
-    padding:0px 30px 0px 45px;
+    margin: 30px auto;
+    padding: 20px 30px;
     border-radius: 15px;
-    border: 150px 700px 150px 250px;
-    font-size: 28px;
     box-shadow: 5px 10px 5px #ffffff;
-    line-height: 25px;
-    max-width: 55%;
-    border-style: solid white;
-    align-items:flex-start;
+    font-size: 16px;
+    line-height: 1.7;
 }
-img{
-    width: 900px;
+
+/* ---------- Images ---------- */
+img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
     height: auto;
-    align-items: center;
-    float: left;
-    margin-right: 15px;
-
+    float: none;
+    margin: 20px 0 15px 0;
 }
-h1{
-     color: #333333;
-    font-size: 41.6px;
-    font-weight: 700;
-    font-variant: normal;
-    font-kerning: normal;
-    text-align: left;
-    text-indent: 0px;
-    line-height: 70px;
-    line-height: normal;
-    text-shadow: 1px 1px black;
 
-}
-#header1{
+/* ---------- Headings ---------- */
+h1 {
     color: #333333;
     font-size: 41.6px;
     font-weight: 700;
-    font-variant: normal;
-    font-kerning: normal;
     text-align: left;
-    text-indent: 0px;
-    line-height: normal;
+    line-height: 1.25;
     text-shadow: 1px 1px black;
-
+    margin: 10px 0;
+    overflow-wrap: break-word;
 }
-.link{
+
+.link {
     text-decoration: none;
-    color:#333333;
+    color: #333333;
 }
-.div{
-    text-indent: 1px;
-    font-size: 14x;
-    font-weight: 500;
-    color: #666666;
-    margin-left: 30px;
-    line-height: 25px;
-}
- .paragraph1{
-    color: #666666;
-    font-size: 14px;
-    font-weight: 500;
-    font-variant: normal;
-    text-align: left;
-    text-indent: 0px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    line-height: 25px;
-margin-inline-start: auto;
-    }
-p{
-    color: #666666;
-    font-size: 14px;
-    font-weight:500;
-    font-variant:normal;
-    text-align: justify;
-    letter-spacing: 1px;
-    margin-left: 20px;
-    margin-bottom: 65px;
-    line-height: 25px;
-    padding-right: 25px;
-    padding-left: -15px;
-    
-}
-ol{
-    font-size: 14px;
-    font-weight: 500;
-    font-variant:normal;
-    text-align: justify;
-    letter-spacing: 1px;
-    word-spacing: 0.4px;
-    margin-left: 25px;
-    list-style-position: inside;
-    line-height: 25px;
-    margin-bottom: 10px;
-    padding-right: 25px;
-    padding-left: -15px;
-    word-spacing: -2px;
 
-}
-li{
-    margin-bottom: 14px;
-}
-   
-#div1{
-    font-size: 14px;
-    font-weight: 500;
-    text-align:justify
-}
-.para{
-    text-indent: 1px;
-    letter-spacing: 1px;
-    word-spacing: -2px;
-    font-size: 14px;
-
-    
-}
-.strong{
-    color:#333333;
-    margin-left: 21px;
-    margin-top: 15px;
+.strong,
+.strong2,
+.strong3,
+.strong4,
+.strong5 {
+    display: block;
+    color: #333333;
     font-size: 22px;
     font-weight: 700;
-    font-display: block;
-    display: block;
-    margin-bottom: -35px;
     text-shadow: 1px 1px black;
-
+    margin: 30px 0 15px 0;
 }
-.strongs{
+
+.strongs {
+    display: block;
     font-size: 14px;
     font-weight: 700;
     color: red;
-    font-display: block;
-    display: block;
-     margin-left:20px;
-     margin-bottom: 40px;
-     margin-top: -20px;
-     font-style: italic;
+    font-style: italic;
+    margin: 20px 0 30px 0;
 }
-.dev{
-    margin-top: 1px;
-    margin-bottom: 1px;
-}
-#header2{
-   color: #333333;
-    font-size: 41.6px;
-    font-weight: 700;
-    font-variant: normal;
-    font-kerning: normal;
-    text-align: left;
-    text-indent: 0px;
-    line-height: 55px;
-    text-shadow: 1px 1px black;
 
-}
-.strong2{
-     color:#333333;
-    margin-left: -15px;
-    margin-top: 15px;
-    font-size: 22px;
-    font-weight: 700;
-    font-display: block;
-    display: block;
-    margin-bottom: 15px;
-    text-shadow: 1px 1px black;
-
-}
-.proud{
-     color: #666666;
-    font-size: 14px;
-    font-weight:500;
-    font-variant:normal;
-    text-align: justify;
-    letter-spacing: 1px;
-    margin-left: 20px;
-    margin-bottom: 10px;
-    line-height: 25px;
-    padding-right: 25px;
-    padding-left: -15px;
-    font-style:normal;
-   
-}
-.strong3{
-      color:#333333;
-    margin-left: 22px;
-    margin-top: 50px;
-    font-size: 22px;
-    font-weight: 700;
-    font-display: block;
-    display: block;
-    margin-bottom: -45px;
-    text-shadow: 1px 1px black;
-}
-.addition{
-    margin-top: auto;
-    margin-left: 3px;
-    margin-bottom: 4px;
-}
-.strong4{
-      color:#333333;
-    margin-left: 22px;
-    margin-top: 50px;
-    font-size: 22px;
-    font-weight: 700;
-    font-display: block;
-    display: block;
-    margin-bottom: -45px;
-    text-shadow: 1px 1px black;
-}
-.strong5{
-color:#333333;
-    margin-left: 22px;
-    margin-top: 50px;
-    font-size: 22px;
-    font-weight: 700;
-    font-display: block;
-    display: block;
-    margin-bottom: -45px;
-    text-shadow: 1px 1px black;
-}
-.links{
-    text-decoration: none;
-    color:#2EA3F2;
+/* ---------- Text ---------- */
+p,
+.paragraph1,
+.para1,
+.para,
+.par,
+.proud,
+.dev {
     font-size: 14px;
     font-weight: 500;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0 0 16px 0;
+    padding: 0;
+}
+
+.paragraph1,
+.para1 {
+    text-align: left;
+    margin: 12px 0 18px 0;
+}
+
+.j,
+.k,
+.o,
+.b,
+.p,
+.address,
+.addition {
+    margin-top: 0;
+    margin-left: 0;
+    margin-bottom: 16px;
+}
+
+.address {
+    margin-top: 20px;
+}
+
+/* ---------- Lists ---------- */
+ol,
+ul {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0 0 20px 0;
+    padding-left: 25px;
+    list-style-position: outside;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* ---------- Links ---------- */
+.links,
+.linked {
+    text-decoration: none;
+    color: #2EA3F2;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.links {
     font-style: italic;
 }
-ul{
-     font-size: 14px;
-    font-weight: 500;
-    font-variant:normal;
-    text-align: justify;
-    letter-spacing: 1px;
-    word-spacing: 0.4px;
-    margin-left: 15px;
-    line-height: 25px;
-    margin-bottom: -45px;
-    padding-right: 25px;
-    padding-left: -15px;
-    word-spacing: -2px;
-    display: block;
-    margin-top: -1px;
+
+/* ---------- Drop cap ---------- */
+.dropcap {
+    font-size: 5.7rem;
+    font-weight: 100;
+    float: left;
+    line-height: 0.75;
+    margin-right: 6px;
+    margin-top: 4px;
+    color: #777777;
 }
-.yam{
-    text-align: left;
-    margin-left: -20px;
+
+/* ---------- Remove forced line breaks inside text ---------- */
+p br,
+h1 br {
+    display: none;
 }
-.p{
-    margin-bottom: 10px;
+
+/* ---------- Tablets ---------- */
+@media (max-width: 768px) {
+    .content {
+        padding: 15px 20px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .strong,
+    .strong2,
+    .strong3,
+    .strong4,
+    .strong5 {
+        font-size: 20px;
+    }
+
+    p,
+    ol,
+    ul {
+        text-align: left;
+    }
 }
-.j{
-    margin-bottom: 30px;
+
+/* ---------- Phones ---------- */
+@media (max-width: 480px) {
+    body {
+        padding: 8px;
+    }
+
+    .content {
+        padding: 12px 14px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .strong,
+    .strong2,
+    .strong3,
+    .strong4,
+    .strong5 {
+        font-size: 18px;
+    }
+
+    .dropcap {
+        font-size: 4rem;
+    }
+
+    ol,
+    ul {
+        padding-left: 20px;
+    }
 }
-.k{
-    margin-bottom: -50px;
-    }
-    .o{
-        margin-left: 0px;
-    }
-    .b{
-        margin-top: -55px;
-        margin-left: 0px;
-    }
-    .linked{
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        color: #2EA3F2;
-    }
-    .address{
-        margin-top: -45px;
-        margin-left: 0px;
-        margin-bottom: 5px;
-    }
-   .para1{
-    color: #666666;
-    font-size: 14px;
-    font-weight: 500;
-    font-variant: normal;
-    text-align: left;
-    text-indent: 0px;
-    margin-top: 15px;
-    margin-bottom: 15px;
-    line-height: 25px;
-margin-inline-start: auto;
-    }
-    .dropcap{
-        font-size: 5.7rem;
-        font-weight: 100;
-        float: left;
-        line-height: 0.7;
-        margin-right:1px;
-        margin-top: 4px;
-        color: #777777;
-    }
-    .par{
-    text-indent: 0px;
-    letter-spacing: 1px;
-    word-spacing: -2px;
-    font-size: 14px;
-    margin-left: 0px;
-    }
